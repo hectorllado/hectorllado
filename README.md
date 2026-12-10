@@ -1,5 +1,5 @@
-🎓   Bachelor of Information Systems.
-👨‍💻   I'm a Software Engineer @ ITERIS.
+🎓   BSc in Computer Science.
+👨‍💻   Software Engineer @ PagBank.
 💻   At the moment I'm working with Back-end Development, using Java, Spring boot, Cloud Computing, SOLID and Microservices.
 
 
